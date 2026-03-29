@@ -1,0 +1,42 @@
+# === Java Compiled & Build Artifacts ===
+*.class
+/target/
+target/
+/bin/
+bin/
+build/
+*.jar
+*.war
+*.ear
+build_output.txt
+
+# === Local Environment & Secrets ===
+db.properties
+.env
+
+# === Generated Reports & Invoices ===
+hoadon/*.pdf
+
+# === IDE & Editor Config ===
+.vscode/
+.idea/
+*.iml
+.metadata/
+.settings/
+.classpath
+.project
+.continue/
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+nb-configuration.xml
+
+# === OS & Logs ===
+*.log
+.DS_Store
+Thumbs.db
+
+# === NetBeans GUI Builder Form Backups ===
+*.form

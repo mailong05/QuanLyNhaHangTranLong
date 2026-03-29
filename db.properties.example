@@ -1,0 +1,5 @@
+# Copy this file to db.properties and update with your local SQL Server credentials.
+# You can also override these settings via environment variables: DB_URL, DB_USERNAME, DB_PASSWORD.
+db.url=jdbc:sqlserver://localhost:1433;databaseName=QuanLyDatBan;encrypt=true;trustServerCertificate=true
+db.username=sa
+db.password=your_password_here
